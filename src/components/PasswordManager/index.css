@@ -1,0 +1,183 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #9ba9eb;
+  display: flex;
+  justify-content: center;
+  padding: 30px 15px;
+  font-family: 'Roboto';
+}
+
+.password-manager-container {
+  width: 100%;
+  max-width: 900px;
+  background-color: #5763a5;
+  border-radius: 10px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+/* =============== Top Section =============== */
+.top-card {
+  background-color: #454f84;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.password-form {
+  background-color: #f8fafc;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-width: 250px;
+}
+
+.form-heading {
+  font-size: 20px;
+  color: #454f84;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  border: 1px solid #c3caea;
+  border-radius: 6px;
+  background-color: #ffffff;
+  margin-bottom: 15px;
+  padding: 8px 10px;
+}
+
+.input-field img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.input-field input {
+  border: none;
+  outline: none;
+  flex-grow: 1;
+  font-size: 14px;
+  color: #454f84;
+  background-color: transparent;
+}
+
+.add-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.password-manager-image {
+  width: 300px;
+  margin-top: 20px;
+}
+
+/* =============== Bottom Section =============== */
+.passwords-list-container {
+  background-color: #454f84;
+  border-radius: 10px;
+  margin-top: 25px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.count-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.your-passwords-text {
+  color: #f8fafc;
+  font-size: 20px;
+  margin: 0;
+}
+
+.count {
+  background-color: #0ea5e9;
+  color: #ffffff;
+  padding: 2px 10px;
+  border-radius: 15px;
+  font-weight: 600;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #c3caea;
+  border-radius: 6px;
+  background-color: #f8fafc;
+  padding: 5px 10px;
+}
+
+.search-box img {
+  width: 18px;
+  margin-right: 6px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-size: 14px;
+  color: #454f84;
+}
+
+.show-password-toggle {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 15px;
+  gap: 5px;
+}
+
+.show-password-toggle label {
+  color: #f8fafc;
+  font-size: 14px;
+}
+
+.no-passwords-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #f8fafc;
+  margin-top: 30px;
+}
+
+.no-passwords-image {
+  width: 200px;
+  margin-bottom: 15px;
+}
+
+.passwords-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
